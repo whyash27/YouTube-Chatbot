@@ -1,0 +1,25 @@
+# LangChain Core
+langchain
+langchain-core
+
+# Google Gemini Integration
+langchain-google-genai
+google-generativeai
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+youtube-transcript-api
+
+langchain-community
+
+faiss-cpu
+
+tiktoken
+
+langchain-groq
+streamlit
